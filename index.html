@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+// استبدل القيمة برابط APK الموقّع في أحدث إصدار على GitHub Releases.
+const APK_URL = 'REPLACE_WITH_RELEASE_URL';
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100e15">
+<meta name="description" content="فلك | Falak TV، مشغّل أندرويد لمشاهدة محتوى اشتراك Xtream الخاص بك.">
+<title>فلك | Falak TV</title>
+<link rel="icon" type="image/png" href="falak-icon.png">
+<style>
+@font-face{font-family:FalakArabic;src:url('./NotoSansArabic-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:FalakArabic;src:url('./NotoSansArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#100e15;--surface:#191622;--panel:#221b2b;--line:#413647;--ink:#fff7f8;--soft:#d3c6d6;--rose:#ff95a3;--violet:#d3b7fa;--width:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.8 FalakArabic,Arial,sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--rose);outline-offset:5px}h1,h2,h3,p,figure{margin:0}svg{display:block}section{scroll-margin-block-start:1rem}[hidden]{display:none!important}
+.wrap{width:min(calc(100% - 2.5rem),var(--width));margin-inline:auto}.skip{position:absolute;inset-block-start:1rem;inset-inline-start:1rem;z-index:2;transform:translateY(-200%);background:#fff;color:#100e15;padding:.5rem 1rem}.skip:focus{transform:none}
+.site-head{border-block-end:1px solid var(--line);background:#100e15}.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;min-height:4.5rem;padding-block:.5rem}.brand{text-decoration:none;display:inline-flex;align-items:center;gap:.65rem;font-weight:700;min-height:44px}.brand img{border-radius:.7rem}.brand span{font-size:1.2rem}.brand bdi{color:var(--soft);font:700 .86rem/1.3 system-ui,sans-serif}.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.2rem;color:var(--soft);font-size:.86rem}.top nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.top nav a:hover{color:var(--rose)}
+.hero{background:radial-gradient(ellipse at 17% 54%,#35223e 0,transparent 55%),var(--bg);border-block-end:1px solid var(--line)}.hero-inner{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);align-items:center;gap:2.75rem;padding-block:clamp(3rem,8vw,6.2rem)}.hero-copy{min-width:0}.platform{display:inline-flex;align-items:center;gap:.55rem;border:1px solid #594267;border-radius:2rem;padding:.17rem .85rem;color:var(--violet);background:#251b30;font-size:.84rem}.platform:before{content:'';width:.46rem;height:.46rem;border-radius:50%;background:var(--violet)}
+.wordmark{display:flex;align-items:baseline;flex-wrap:wrap;gap:.12em .22em;font-size:clamp(3rem,8vw,5.6rem);line-height:1.35;margin-block:.6rem .15rem;letter-spacing:-.03em}.wordmark bdi{font:700 .47em/1.08 system-ui,sans-serif;letter-spacing:-.047em}.wordmark .divider{font:400 .43em/1 system-ui,sans-serif;color:#b08ec7}.tag{color:var(--rose);font-size:clamp(1.36rem,3.15vw,2.15rem);line-height:1.6;font-weight:700}.intro{max-width:35ch;color:var(--soft);margin-block:.65rem 1.55rem}.actions{display:flex;align-items:flex-start;flex-wrap:wrap;gap:.55rem 1.2rem}.download{min-height:3.35rem;display:inline-flex;gap:.55rem;align-items:center;justify-content:center;padding:.6rem 1.1rem;border-radius:.8rem;background:var(--rose);color:#24111b;font-weight:700;text-decoration:none}.download:hover:not([aria-disabled]){background:#ffc2cd}.download[aria-disabled]{background:#34273d;color:#ddd0e2;box-shadow:inset 0 0 0 1px #5b4766;cursor:not-allowed}.help-link{font-weight:700;min-height:3.35rem;display:inline-flex;align-items:center;color:var(--violet)}.download-status{color:var(--soft);font-size:.87rem;margin-block-start:.58rem;min-height:1.65em}
+.orbit{display:grid;place-items:center;position:relative;isolation:isolate;min-block-size:18rem;aspect-ratio:1.17;max-inline-size:100%;background:radial-gradient(ellipse,#4b2c58 0,transparent 70%)}.orbit svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.orbit img{width:clamp(5.4rem,13vw,8.8rem);border-radius:25%;box-shadow:0 1.5rem 4rem #06030a85,0 0 0 1px #c38bda48}.section{padding-block:clamp(2.65rem,6vw,4.65rem)}.section+.section{border-block-start:1px solid var(--line)}.section h2{font-size:clamp(1.72rem,4vw,2.45rem);line-height:1.5;letter-spacing:-.015em}.section .summary{color:var(--soft);max-width:62ch;margin-block:.3rem 1.5rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.feature{background:var(--surface);border:1px solid var(--line);padding:1.05rem 1.15rem;border-radius:1.1rem;display:grid;grid-template-columns:2.4rem minmax(0,1fr);align-items:start;gap:.75rem}.feature-icon{color:var(--rose);background:#322235;border-radius:.65rem;display:grid;place-items:center;width:2.4rem;height:2.4rem}.feature-icon svg,.download svg{width:1.23rem;height:1.23rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.feature h3,.steps h3{font-size:1.05rem;line-height:1.6}.feature p,.steps p{color:var(--soft);font-size:.9rem;margin-block-start:.25rem}
+.screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.screen{border:1px solid var(--line);border-radius:1.15rem;padding:1rem;background:radial-gradient(ellipse at 50% 0,#2d2239,var(--surface) 75%)}.screen a{display:block;width:fit-content;max-width:100%;margin-inline:auto;border-radius:.65rem}.screen a:hover img{border-color:var(--rose)}.screen img{height:clamp(14rem,30vw,25rem);width:auto;max-width:100%;object-fit:contain;margin-inline:auto;display:block;background:#100e15;border:1px solid #564761;border-radius:.65rem}.screen.wide{grid-column:1/-1}.screen.wide a{width:min(100%,730px)}.screen.wide img{width:100%;height:auto}.screen figcaption{text-align:center;font-size:.94rem;font-weight:700;margin-block-start:.75rem}.screen small{display:block;color:var(--soft);font-weight:400;font-size:.79rem}.steps{counter-reset:step;list-style:none;padding:0;margin:0}.steps li{counter-increment:step;background:var(--surface);padding:1rem 1.15rem 1.18rem;border:1px solid var(--line);border-radius:1.1rem}.steps li:before{content:counter(step,arabic-indic);display:grid;place-items:center;color:var(--violet);background:#30243d;width:2.25rem;height:2.25rem;border-radius:.65rem;margin-block-end:.6rem;font-weight:700}.install-note{margin-block-start:1rem;color:var(--soft);font-size:.9rem}.footer{border-block-start:1px solid var(--line);background:#16121d;padding-block:1.45rem 1.75rem}.footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:.9rem 2rem;flex-wrap:wrap}.footer p{font-size:.9rem;color:var(--soft);max-width:57ch}.footer .brand{margin-block-end:.15rem}.telegram{min-height:44px;display:inline-flex;align-items:center;gap:.5rem;color:var(--violet);font-weight:700}.telegram bdi{font:700 .92rem/1.3 system-ui,sans-serif}
+@media(max-width:810px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-inner{gap:1rem}.orbit{min-block-size:0}}
+@media(max-width:620px){.help-link{min-height:44px}.hero-inner{grid-template-columns:minmax(0,1fr);gap:1.45rem;padding-block:2.45rem 1.5rem}.orbit{width:min(100%,19rem);margin-inline:auto;aspect-ratio:1.55}.orbit img{width:5.25rem}.hero{background:radial-gradient(ellipse at 50% 92%,#2e203a 0,transparent 58%),var(--bg)}.top nav{gap:.13rem .74rem}.grid,.steps{grid-template-columns:minmax(0,1fr)}.screens{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.screen{padding:.6rem}.screen img{max-height:17rem;height:auto}.screen:first-child{grid-column:1/-1}.screen:first-child img{height:18rem}.screen figcaption{font-size:.85rem}}
+@media(max-width:378px){.wrap{width:calc(100% - 2rem)}.top{display:block}.top nav{padding-inline-start:.05rem}.hero-inner{padding-block-start:2rem}.actions{gap:.4rem .9rem}.wordmark{font-size:2.86rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head" id="top"><div class="wrap top">
+<a class="brand" href="#top"><img src="falak-icon.png" alt="" width="34" height="34"><span>فلك</span><bdi dir="ltr">Falak TV</bdi></a>
+<nav aria-label="أقسام الصفحة"><a href="#features">المزايا</a><a href="#screens">صور التطبيق</a><a href="#install">طريقة التثبيت</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="falak-name"><div class="wrap hero-inner">
+<div class="hero-copy">
+<span class="platform">مشغّل لأجهزة أندرويد</span>
+<h1 id="falak-name" class="wordmark">فلك <span class="divider" aria-hidden="true">|</span> <bdi dir="ltr">Falak TV</bdi></h1>
+<p class="tag">كل المحتوى بفضاء واحد</p>
+<p class="intro">شاهد القنوات والأفلام والمسلسلات المتاحة في اشتراكك، من تطبيق واحد.</p>
+<div class="actions">
+<div><a class="download" id="apk-link" role="link" aria-disabled="true" aria-describedby="download-status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>تحميل تطبيق أندرويد <bdi dir="ltr">(APK)</bdi></a>
+<p class="download-status" id="download-status">رابط التحميل غير متاح بعد.</p></div>
+<a class="help-link" href="#install">طريقة التثبيت</a>
+</div>
+</div>
+<div class="orbit" aria-hidden="true">
+<svg viewBox="0 0 460 360" fill="none" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="ring" x1="68" y1="66" x2="376" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#d7a8fa" stop-opacity=".66"/><stop offset="1" stop-color="#8c619d" stop-opacity=".27"/></linearGradient></defs><g stroke="url(#ring)"><circle cx="230" cy="180" r="145" stroke-dasharray="2 7"/><circle cx="230" cy="180" r="112" opacity=".55"/><ellipse cx="230" cy="180" rx="206" ry="75" transform="rotate(-24 230 180)" stroke-width="1.3"/><ellipse cx="230" cy="180" rx="174" ry="64" transform="rotate(29 230 180)" opacity=".43"/></g><g fill="#e8c5ff"><circle cx="92" cy="118" r="3.3"/><circle cx="348" cy="81" r="2"/><circle cx="373" cy="236" r="4"/><circle cx="79" cy="266" r="2.7"/><circle cx="321" cy="310" r="2"/></g><circle cx="385" cy="124" r="5" fill="#ff95a3"/></svg>
+<img src="falak-icon.png" width="192" height="192" alt="">
+</div>
+</div></section>
+<section class="wrap section" id="features" aria-labelledby="features-title">
+<h2 id="features-title">مزايا فلك</h2><p class="summary">تحكّم بالتشغيل بالطريقة التي تناسبك.</p>
+<div class="grid">
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg></span><div><h3>مشغّل سريع</h3><p>شغّل محتواك وتقدّم أو ارجع من أدوات التحكّم.</p></div></article>
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M6 12h4m3 0h5M6 15h6m3 0h3"/></svg></span><div><h3>ترجمة من المصدر</h3><p>اختر مسار الترجمة إذا أتاحه مزوّد المحتوى.</p></div></article>
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0H4Zm8-3 4-5"/><circle cx="12" cy="15" r="1"/></svg></span><div><h3>سرعة تشغيل</h3><p>أبطئ الفيديو أو سرّعه أثناء المشاهدة.</p></div></article>
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></span><div><h3>قفل الشاشة</h3><p>اقفل أدوات المشغّل لتجنّب اللمسات بالخطأ.</p></div></article>
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg></span><div><h3>تحميل الحلقات</h3><p>حمّل الحلقات المتاحة للتحميل على جهازك.</p></div></article>
+<article class="feature"><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3"/><path d="M3 20v-1a5 5 0 0 1 5-5h4m3 4 2 2 4-5"/></svg></span><div><h3>تسجيل دخول محفوظ</h3><p>تُحفظ بيانات دخولك على جهازك لتعود إلى اشتراكك بدون إدخالها كل مرة.</p></div></article>
+</div>
+</section>
+<section class="wrap section" id="screens" aria-labelledby="screens-title">
+<h2 id="screens-title">صور التطبيق</h2><p class="summary">معاينات للواجهة ببيانات تجريبية. اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+<div class="screens">
+<figure class="screen"><a href="falak-home.png" aria-label="عرض مكتبة الاشتراك بالحجم الكامل"><img src="falak-home.png" width="320" height="844" loading="lazy" alt="واجهة مكتبة فلك مع تبويبات الأفلام والمسلسلات والقنوات والبحث"></a><figcaption>مكتبة الاشتراك</figcaption></figure>
+<figure class="screen"><a href="falak-player.png" aria-label="عرض المشغّل العمودي بالحجم الكامل"><img src="falak-player.png" width="390" height="844" loading="lazy" alt="مشغّل عمودي مع شريط التقدّم وخيارات السرعة والقفل والتحميل"></a><figcaption>المشغّل العمودي<small>معاينة من إصدار سابق</small></figcaption></figure>
+<figure class="screen"><a href="falak-splash.png" aria-label="عرض شاشة البدء بالحجم الكامل"><img src="falak-splash.png" width="390" height="844" loading="lazy" alt="شاشة البدء الداكنة وعليها شعار فلك في الوسط"></a><figcaption>شاشة البدء</figcaption></figure>
+<figure class="screen wide"><a href="falak-landscape.png" aria-label="عرض المشغّل بملء الشاشة بالحجم الكامل"><img src="falak-landscape.png" width="844" height="390" loading="lazy" alt="المشغّل بملء الشاشة مع أدوات التقديم والقفل والترجمة"></a><figcaption>المشغّل بملء الشاشة<small>معاينة من إصدار سابق</small></figcaption></figure>
+</div>
+</section>
+<section class="wrap section" id="install" aria-labelledby="install-title">
+<h2 id="install-title">طريقة التثبيت</h2><p class="summary">اتّبع الخطوات بعد توفر ملف <bdi dir="ltr">APK</bdi>.</p>
+<ol class="grid steps">
+<li><h3>اسمح بالتثبيت من هذا المصدر</h3><p>نزّل الملف وافتحه. إذا منع أندرويد التثبيت، افتح الإعدادات من التنبيه واختر «السماح من هذا المصدر» للمتصفّح أو مدير الملفات الذي فتحته منه.</p></li>
+<li><h3>ثبّت فلك</h3><p>ارجع إلى ملف <bdi dir="ltr">APK</bdi> واضغط «تثبيت». إذا كان فلك على جهازك، ثبّت التحديث فوق النسخة الحالية من دون حذفها.</p></li>
+<li><h3>سجّل دخولك</h3><p>افتح فلك وأدخل رابط الخادم واسم المستخدم وكلمة المرور لاشتراك <bdi dir="ltr">Xtream</bdi> الخاص بك.</p></li>
+</ol>
+<p class="install-note">يمكنك إيقاف إذن «السماح من هذا المصدر» بعد انتهاء التثبيت.</p>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner">
+<div><a class="brand" href="#top"><img src="falak-icon.png" width="30" height="30" alt=""><span>فلك</span><bdi dir="ltr">Falak TV</bdi></a><p>فلك مشغّل فقط. لا يوفّر قنوات أو أفلامًا أو مسلسلات أو اشتراكات. تحتاج إلى اشتراك <bdi dir="ltr">Xtream</bdi> خاص بك.</p></div>
+<a class="telegram" href="https://t.me/falaktv">فلك على تيليجرام <bdi dir="ltr">@falaktv</bdi></a>
+</div></footer>
+<script>
+// Fail closed with the default placeholder or a malformed / non-HTTPS URL.
+try {
+  const url = new URL(APK_URL);
+  if (url.protocol === 'https:' && !url.username && !url.password) {
+    const link = document.getElementById('apk-link');
+    link.href = url.href;
+    link.removeAttribute('aria-disabled');
+    link.removeAttribute('role');
+    document.getElementById('download-status').textContent = 'يتطلّب تنزيل الملف اتصالًا بالإنترنت.';
+  }
+} catch (_) {
+  // The built-in status stays visible without configuration or JavaScript.
+}
+</script>
+</body>
+</html>
